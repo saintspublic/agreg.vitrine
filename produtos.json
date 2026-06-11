@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "nome": "Conjuntos - Calças",
+    "categoria": "Vestidos",
+    "preco": 149.90,
+    "imagem": "img/vestido1.jpeg"
+  },
+
+  {
+    "id": 2,
+    "nome": "Conjuntos - Shorts",
+    "categoria": "Vestidos",
+    "preco": 149.90,
+    "imagem": "img/vestido2.jpeg"
+  },
+
+  {
+    "id": 3,
+    "nome": "Conjuntos - Saias",
+    "categoria": "Vestidos",
+    "preco": 149.90,
+    "imagem": "img/vestido3.jpeg"
+  },
+
+  {
+    "id": 4,
+    "nome": "Vestidos",
+    "categoria": "Vestidos",
+    "preco": 149.90,
+    "imagem": "img/vestido4.jpeg"
+  },
+
+  {
+    "id": 5,
+    "nome": "Macacão",
+    "categoria": "Saias",
+    "preco": 89.90,
+    "imagem": "img/saia_jeans1.jpeg"
+  },
+
+  {
+    "id": 6,
+    "nome": "Blusas",
+    "categoria": "Saias",
+    "preco": 89.90,
+    "imagem": "img/saia_jeans2.jpeg"
+  },
+
+  {
+    "id": 7,
+    "nome": "Calças Jeans",
+    "categoria": "Saias",
+    "preco": 89.90,
+    "imagem": "img/saia_jeans3.jpeg"
+  },
+
+  {
+    "id": 8,
+    "nome": "Shorts Jeans",
+    "categoria": "Conjuntos",
+    "preco": 69.90,
+    "imagem": "img/conjunto_bermuda1.jpeg"
+  },
+
+  {
+    "id": 9,
+    "nome": "Saias Jeans",
+    "categoria": "Conjuntos",
+    "preco": 69.90,
+    "imagem": "img/conjunto_bermuda2.jpeg"
+  },
+
+  {
+    "id": 10,
+    "nome": "Conjuntos",
+    "categoria": "Conjuntos",
+    "preco": 69.90,
+    "imagem": "img/conjunto_bermuda3.jpeg"
+  },
+
+  {
+    "id": 11,
+    "nome": "Conjuntos",
+    "categoria": "Conjuntos",
+    "preco": 69.90,
+    "imagem": "img/conjunto_bermuda4.jpeg"
+  },
+  {
+    "id": 11,
+    "nome": "Conjuntos",
+    "categoria": "Conjuntos",
+    "preco": 69.90,
+    "imagem": "img/conjunto_bermuda4.jpeg"
+  }
+]
